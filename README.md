@@ -1,1 +1,1 @@
-# Vehicle-Telemetry-Model-X-
+# Vehicle-Telemetry-Model-X
